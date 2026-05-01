@@ -1,0 +1,9 @@
+[Unit]
+Description=Monitor KDE config changes
+
+[Path]
+PathChanged=/home/first_user/.config
+PathChanged=/home/second_user/.config
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync KDE config between users
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/kde_sync.sh
